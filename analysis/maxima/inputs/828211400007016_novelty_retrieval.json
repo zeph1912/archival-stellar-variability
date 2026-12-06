@@ -1,0 +1,57 @@
+{
+  "oid": 828211400007016,
+  "errors": [],
+  "matches": [
+    {
+      "oid": 24771922,
+      "main_id": "ZTF J195749.61+624717.8",
+      "ra": 299.45671149865586,
+      "dec": 62.78830440427723,
+      "otype": "EB*",
+      "nbref": 3,
+      "sep": 0.095996924613287
+    }
+  ],
+  "aliases": [
+    {
+      "ids": "ZTF J195749.61+624717.8|Gaia DR3 2238243732967326592"
+    }
+  ],
+  "references": [
+    {
+      "bibcode": "2020ApJS..249...18C",
+      "title": "The Zwicky Transient Facility catalog of periodic variable stars.",
+      "doi": "10.3847/1538-4365/ab9cae"
+    },
+    {
+      "bibcode": "2022ApJ...932..118C",
+      "title": "Searching for Anomalies in the ZTF Catalog of Periodic Variable Stars.",
+      "doi": "10.3847/1538-4357/ac69d4"
+    },
+    {
+      "bibcode": "2023A&A...674A..16M",
+      "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+      "doi": "10.1051/0004-6361/202245330"
+    }
+  ],
+  "vsx": {
+    "VSXObjects": {
+      "VSXObject": [
+        {
+          "Name": "ZTF J195749.61+624717.8",
+          "RA2000": "299.45671",
+          "Declination2000": "62.78830",
+          "VariabilityType": "EW",
+          "Period": "0.8607222",
+          "Epoch": "2458294.8213",
+          "MaxMag": "15.776 r",
+          "MinMag": "(0.216) r",
+          "Discoverer": "Zwicky Transient Facility (ZTF)",
+          "Category": "Variable",
+          "OID": "1996654",
+          "Constellation": "Dra"
+        }
+      ]
+    }
+  }
+}

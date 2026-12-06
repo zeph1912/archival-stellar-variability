@@ -1,0 +1,67 @@
+{
+  "oid": 823214400001602,
+  "errors": [],
+  "matches": [
+    {
+      "oid": 10098672,
+      "main_id": "CRTS J154933.1+644548",
+      "ra": 237.38814528367,
+      "dec": 64.76349648739,
+      "otype": "EB*",
+      "nbref": 5,
+      "sep": 0.30826456002065533
+    }
+  ],
+  "aliases": [
+    {
+      "ids": "ZTF J154933.11+644548.7|Gaia DR3 1641180297420266368|CRTS J154933.1+644548|Gaia DR2 1641180297420266368"
+    }
+  ],
+  "references": [
+    {
+      "bibcode": "2014ApJS..213....9D",
+      "title": "The Catalina surveys periodic variable star catalog.",
+      "doi": "10.1088/0067-0049/213/1/9"
+    },
+    {
+      "bibcode": "2020ApJS..249...18C",
+      "title": "The Zwicky Transient Facility catalog of periodic variable stars.",
+      "doi": "10.3847/1538-4365/ab9cae"
+    },
+    {
+      "bibcode": "2022ApJ...932..118C",
+      "title": "Searching for Anomalies in the ZTF Catalog of Periodic Variable Stars.",
+      "doi": "10.3847/1538-4357/ac69d4"
+    },
+    {
+      "bibcode": "2022yCat.1358....0G",
+      "title": "Gaia Data Release 3 (Gaia DR3). Part 4. Variability.",
+      "doi": ""
+    },
+    {
+      "bibcode": "2023A&A...674A..16M",
+      "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+      "doi": "10.1051/0004-6361/202245330"
+    }
+  ],
+  "vsx": {
+    "VSXObjects": {
+      "VSXObject": [
+        {
+          "Name": "CSS_J154933.1+644548",
+          "RA2000": "237.38813",
+          "Declination2000": "64.76342",
+          "ProperMotionRA": "-11.1000",
+          "ProperMotionDec": "3.7000",
+          "VariabilityType": "EW",
+          "Period": "0.275576",
+          "MaxMag": "15.03 CV",
+          "MinMag": "(0.61) CV",
+          "Category": "Variable",
+          "OID": "385575",
+          "Constellation": "Dra"
+        }
+      ]
+    }
+  }
+}

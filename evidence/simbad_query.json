@@ -1,0 +1,11 @@
+{
+  "retrieved_utc": "2026-11-12T17:47:30.786484+00:00",
+  "service": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+  "radius_arcsec": 10,
+  "targets": 21,
+  "matched_targets": 20,
+  "identities": 20,
+  "source_reference_associations": 115,
+  "distinct_papers": 14,
+  "description": "Source identities and linked reference records for the 21 reported targets, selected from the archive response. Matching uses a 10-arcsec cone and the target positions in findings.csv."
+}

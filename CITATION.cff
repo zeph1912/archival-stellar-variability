@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use these measurements, cite the versioned archive and the underlying surveys."
+title: "Secondary periods, eclipse timing, and changing maxima in archival stellar light curves"
+authors:
+  - family-names: Yao
+    given-names: Zhihao
+    affiliation: New Jersey Institute of Technology
+type: dataset

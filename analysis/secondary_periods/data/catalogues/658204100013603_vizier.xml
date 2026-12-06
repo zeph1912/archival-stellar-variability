@@ -1,0 +1,927 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+  xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+ <DESCRIPTION>
+   VizieR Astronomical Server vizier.idia.ac.za
+    Date: 2026-10-30T11:53:34 [V7.6.1]
+   Explanations and Statistics of UCDs:			See LINK below
+   In case of problem, please report to:	cds-question@unistra.fr
+ </DESCRIPTION>
+<!-- VOTable description at http://www.ivoa.net/Documents/latest/VOT.html -->
+<INFO name="service_protocol" value="ASU">  IVOID of the protocol through which the data was retrieved</INFO>
+<INFO name="request_date" value="2026-10-30T11:53:34">  Query execution date</INFO>
+<INFO name="request" value="https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&amp;-c=75.213593+30.607485&amp;-c.rs=10&amp;-out.all=1&amp;-out.max=100">  Full request URL</INFO>
+<INFO name="contact" value="cds-question@unistra.fr">  Email or URL to contact publisher</INFO>
+<INFO name="server_software" value="VizieR/7.6.1">  Software version</INFO>
+<INFO name="publisher" value="CDS">  Data centre that produced the VOTable</INFO>
+<INFO name="CatalogsExamined" value="5">
+  5 catalogues with potential matches were examined.
+</INFO>
+
+<!--
+Execution Reports
+ -->
+<INFO ID="Target" name="-c" value="075.213593+30.607485,rs=10.">
+Constraint -out.max=100</INFO>
+
+<RESOURCE ID="yCat_37100245" name="J/A+A/710/A245" type="results">
+  <DESCRIPTION>Super-Nyquist freq. in Kepler delta Scuti stars (Mo+, 2026)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/a+a/710/a245">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/a+a/710/a245">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Mo Y.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2026A&amp;A...710A.245M">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="A&amp;A">    Journal name  </INFO>
+  <INFO name="original_date" value="2026">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/710/A245">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier/bc-p6/lcef">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2026-10-08">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000_2000.000" system="eq_FK5" equinox="J2000" epoch="2000.000"/>
+  <TABLE ID="J_A_A_710_A245_table1" name="J/A+A/710/A245/table1">
+    <DESCRIPTION>Catalog of super-Nyquist frequencies</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/710/A245/table1 -->
+    <FIELD name="_r" ucd="pos.angDistance" datatype="double" width="5" precision="2"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Distance from center (075.21359+30.60748)[FK5/J2000], at Epoch=J2000.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/710/A245/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="KIC" ucd="meta.id;meta.main" datatype="int" width="8"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>KIC number</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/A+A/710/A245&amp;KIC=${KIC}"/>
+    </FIELD>
+    <FIELD name="Freq" ucd="em.freq" datatype="double" width="10" precision="6" unit="uHz"><!-- ucd="OBS_FREQUENCY" -->
+      <DESCRIPTION>Super-Nyquist frequency</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Freq" ucd="stat.error" datatype="double" width="9" precision="6" unit="uHz"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Super-Nyquist frequency uncertainty</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Amp" ucd="src.var.amplitude" datatype="float" width="7" precision="4"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>Amplitude of the super-Nyquist frequency in ppt unit (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Amp" ucd="stat.error" datatype="float" width="7" precision="4"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Amplitude uncertainty of the super-Nyquist frequency in ppt unit (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SNRFELIX" ucd="stat.fit.goodness" datatype="float" width="7" precision="1"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>Detection significance from FELIX</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SNRmod" ucd="stat.fit.goodness" datatype="float" width="4" precision="1"><!-- ucd="STAT_SIGNIFICANCE" -->
+      <DESCRIPTION>Significance of frequency modulation from automated sLSP analysis</DESCRIPTION>
+    </FIELD>
+    <FIELD name="fR" ucd="em.freq" datatype="double" width="11" precision="6" unit="uHz"><!-- ucd="VAR_FREQ" -->
+      <DESCRIPTION>Real frequency corresponding to the super-Nyquist frequency</DESCRIPTION>
+    </FIELD>
+    <FIELD name="C" ucd="meta.code" datatype="unsignedByte" width="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>[0/1] Classification flag (2)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Range" ucd="meta.code" datatype="short" width="2"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Nyquist-interval flag (3)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="SC" ucd="meta.code" datatype="short" width="2"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Short-cadence photometry flag (4)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right Ascension (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000_2000.000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000) from SIMBAD (not part of the original data)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+</RESOURCE>
+
+<RESOURCE ID="yCat_36860174" name="J/A+A/686/A174" type="results">
+  <DESCRIPTION>delta Scuti stars in TESS cycle-4 (Lv+, 2024)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/a+a/686/a174">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/a+a/686/a174">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Lv C.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2024A&amp;A...686A.174L">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="A&amp;A">    Journal name  </INFO>
+  <INFO name="original_date" value="2024">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/686/A174">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.36860174">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2024-11-07">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="J2000" system="eq_FK5" equinox="J2000"/>
+  <TABLE ID="J_A_A_686_A174_tablea1" name="J/A+A/686/A174/tablea1">
+    <DESCRIPTION>Stellar parameters for the 765 delta Scuti stars</DESCRIPTION>
+    <!-- RowName: ${TIC} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/686/A174/tablea1 -->
+    <FIELD name="_r" ucd="pos.angDistance" datatype="double" width="6" precision="3"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Distance from center (075.213593+30.607485000)[FK5/J2000]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/686/A174/tablea1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="TA2" ucd="meta.ref.url" datatype="char" arraysize="1"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>indicates LAMOST parameters in table A2</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=36860174&amp;-out.all&amp;-corr=FK=TIC&amp;-out.max=9999&amp;TIC===${TIC}" value="${TA2}"/>
+    </FIELD>
+    <FIELD name="TIC" ucd="meta.id;meta.main" datatype="long" width="10"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>TESS Input Catalog (TIC) number</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=IV/38/tic&amp;TIC=${TIC}"/>
+    </FIELD>
+    <FIELD name="RAJ2000" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="10" precision="6" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEJ2000" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="13" precision="9" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Vmag" ucd="phot.mag;em.opt.V" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_JHN_V" -->
+      <DESCRIPTION>V band magnitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="short" width="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>Effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;phys.temperature.effective" datatype="short" width="3" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in Effective temperature</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="Mass" ucd="phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="PHYS_MASS_MISC" -->
+      <DESCRIPTION>? Stellar mass</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Mass" ucd="stat.error;phys.mass" datatype="float" width="5" precision="2" unit="solMass"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in stellar mass</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="R" ucd="phys.size.radius" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>? Stellar radius</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_R" ucd="stat.error" datatype="float" width="5" precision="2" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in Stellar radius</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="logg" ucd="phys.gravity" datatype="float" width="5" precision="2" unit="log(cm.s**-2)"><!-- ucd="PHYS_GRAVITY_SURFACE" -->
+      <DESCRIPTION>? Gravitational acceleration</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_logg" ucd="stat.error" datatype="float" width="5" precision="2" unit="log(cm.s**-2)"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in logg</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Lum" ucd="phys.luminosity" datatype="float" width="5" precision="2"><!-- ucd="PHYS_LUMINOSITY_GENERAL" -->
+      <DESCRIPTION>? Luminosity</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="e_Lum" ucd="stat.error" datatype="float" width="5" precision="2"><!-- ucd="ERROR" -->
+      <DESCRIPTION>? Error in luminosity</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="plx" ucd="pos.parallax.trig" datatype="float" width="5" precision="2" unit="mas"><!-- ucd="POS_PARLX_TRIG" -->
+      <DESCRIPTION>Parallax</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_plx" ucd="stat.error;pos.parallax" datatype="float" width="5" precision="2" unit="mas"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error in parallax</DESCRIPTION>
+    </FIELD>
+    <FIELD name="VMAG" ucd="phys.magAbs" datatype="float" width="5" precision="2" unit="mag"><!-- ucd="PHOT_ABS-MAG_BAND" -->
+      <DESCRIPTION>Absolute V magnitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Freq" ucd="em.freq;src.var" datatype="float" width="7" precision="4" unit="c.d**-1"><!-- ucd="VAR_FREQ" -->
+      <DESCRIPTION>Frequency at maximum power</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Freq" ucd="stat.error" datatype="float" width="7" precision="4" unit="c.d**-1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error in Frequency at maximum power</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Amp" ucd="phot.mag" datatype="float" width="6" precision="2" unit="mmag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>Amplitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Amp" ucd="stat.error" datatype="float" width="5" precision="2" unit="mmag"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error in Amplitude</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Q" ucd="stat.fit.param" datatype="float" width="6" precision="3"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>? Pulsation constant</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+</RESOURCE>
+
+<RESOURCE ID="yCat_37030240" name="J/A+A/703/A240" type="results">
+  <DESCRIPTION>PU learning of hybrid pulsators in TESS (Kliapets+, 2025)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/a+a/703/a240">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/a+a/703/a240">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Kliapets M.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2025A&amp;A...703A.240K">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="A&amp;A">    Journal name  </INFO>
+  <INFO name="original_date" value="2025">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/703/A240">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier/bc-nz/lcea">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2026-09-14">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <COOSYS ID="H_2016.000" system="ICRS" epoch="2016.000"/>
+  <TABLE ID="J_A_A_703_A240_table1" name="J/A+A/703/A240/table1">
+    <DESCRIPTION>Hybrib mode pulsator candidates</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/703/A240/table1 -->
+    <FIELD name="_r" ucd="pos.angDistance" datatype="double" width="6" precision="3"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Distance from center ( 75.21359300000+30.60748500000)[ICRS], at Epoch=J2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/703/A240/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="TIC" ucd="meta.id;meta.main" datatype="long" width="10"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>TESS Input Catalog ID</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=IV/38/tic&amp;TIC=${TIC}"/>
+    </FIELD>
+    <FIELD name="GaiaDR3" ucd="meta.id" datatype="long" width="19"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Gaia DR3 source ID</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3&amp;Source=${GaiaDR3}"/>
+    </FIELD>
+    <FIELD name="RA_ICRS" ucd="pos.eq.ra;meta.main" ref="H_2016.000" datatype="double" width="15" precision="11" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (ICRS) at Ep=2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE_ICRS" ucd="pos.eq.dec;meta.main" ref="H_2016.000" datatype="double" width="15" precision="11" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (ICRS) at Ep=2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sector" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_REGION" -->
+      <DESCRIPTION>TESS observing sector</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Freqlow" ucd="em.freq;src.var" datatype="double" width="19" precision="16" unit="c.d**-1"><!-- ucd="VAR_FREQ" -->
+      <DESCRIPTION>Dominant frequency &lt;4c/d</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Freqlow" ucd="stat.error" datatype="double" width="22" precision="E15" unit="c.d**-1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Freqlow</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Amplow" ucd="src.var.amplitude" datatype="double" width="19" precision="16" unit="%"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>Amplitude of freq_low</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Amplow" ucd="stat.error" datatype="double" width="22" precision="E15" unit="%"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Amplow</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Freqhigh" ucd="em.freq;src.var" datatype="double" width="19" precision="16" unit="c.d**-1"><!-- ucd="VAR_FREQ" -->
+      <DESCRIPTION>Dominant frequency &gt;4c/d</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Freqhigh" ucd="stat.error" datatype="double" width="22" precision="E15" unit="c.d**-1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Freqhigh</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Amphigh" ucd="src.var.amplitude" datatype="double" width="19" precision="16" unit="%"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>Amplitude of dominant frequency</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Amphigh" ucd="stat.error" datatype="double" width="22" precision="E15" unit="%"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Amphigh</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="double" width="10" precision="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>Effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;phys.temperature.effective" datatype="double" width="14" precision="9" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rad" ucd="phys.size.radius" datatype="double" width="20" precision="16" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>Stellar radius</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Rad" ucd="stat.error" datatype="double" width="19" precision="16" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Rad</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Lum" ucd="phys.luminosity" datatype="double" width="23" precision="16" unit="solLum"><!-- ucd="PHYS_LUMINOSITY_GENERAL" -->
+      <DESCRIPTION>Stellar luminosity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Lum" ucd="stat.error" datatype="double" width="22" precision="16" unit="solLum"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Lum</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Prob" ucd="stat.probability" datatype="double" width="19" precision="16"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>Probability of being a hybrid</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_703_A240_table2" name="J/A+A/703/A240/table2">
+    <DESCRIPTION>p-mode pulsator candidates</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/703/A240/table2 -->
+    <FIELD name="_r" ucd="pos.angDistance" datatype="double" width="6" precision="3"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Distance from center ( 75.21359300000+30.60748500000)[ICRS], at Epoch=J2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/703/A240/table2&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="TIC" ucd="meta.id;meta.main" datatype="long" width="10"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>TESS Input Catalog ID</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=IV/38/tic&amp;TIC=${TIC}"/>
+    </FIELD>
+    <FIELD name="GaiaDR3" ucd="meta.id" datatype="long" width="19"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Gaia DR3 source ID</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3&amp;Source=${GaiaDR3}"/>
+    </FIELD>
+    <FIELD name="RA_ICRS" ucd="pos.eq.ra;meta.main" ref="H_2016.000" datatype="double" width="15" precision="11" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (ICRS) at Ep=2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE_ICRS" ucd="pos.eq.dec;meta.main" ref="H_2016.000" datatype="double" width="15" precision="11" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (ICRS) at Ep=2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sector" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_REGION" -->
+      <DESCRIPTION>TESS observing sector</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Freqhigh" ucd="em.freq;src.var" datatype="double" width="19" precision="16" unit="c.d**-1"><!-- ucd="VAR_FREQ" -->
+      <DESCRIPTION>Dominant frequency &gt;4c/d</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Freqhigh" ucd="stat.error" datatype="double" width="22" precision="E15" unit="c.d**-1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Freqhigh</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Amphigh" ucd="src.var.amplitude" datatype="double" width="19" precision="16" unit="%"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>Amplitude of Freqhigh</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Amphigh" ucd="stat.error" datatype="double" width="22" precision="E15" unit="%"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Amphigh</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="double" width="10" precision="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>Effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;phys.temperature.effective" datatype="double" width="14" precision="9" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rad" ucd="phys.size.radius" datatype="double" width="19" precision="16" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>Stellar radius</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Rad" ucd="stat.error" datatype="double" width="19" precision="16" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Rad</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Lum" ucd="phys.luminosity" datatype="double" width="22" precision="16" unit="solLum"><!-- ucd="PHYS_LUMINOSITY_GENERAL" -->
+      <DESCRIPTION>Stellar luminosity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Lum" ucd="stat.error" datatype="double" width="21" precision="16" unit="solLum"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Lum</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_703_A240_table3" name="J/A+A/703/A240/table3">
+    <DESCRIPTION>g-mode pulsator candidates</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/703/A240/table3 -->
+    <FIELD name="_r" ucd="pos.angDistance" datatype="double" width="6" precision="3"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Distance from center ( 75.21359300000+30.60748500000)[ICRS], at Epoch=J2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/703/A240/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="TIC" ucd="meta.id;meta.main" datatype="long" width="10"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>TESS Input Catalog ID</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=IV/38/tic&amp;TIC=${TIC}"/>
+    </FIELD>
+    <FIELD name="GaiaDR3" ucd="meta.id" datatype="long" width="19"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Gaia DR3 source ID</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3&amp;Source=${GaiaDR3}"/>
+    </FIELD>
+    <FIELD name="RA_ICRS" ucd="pos.eq.ra;meta.main" ref="H_2016.000" datatype="double" width="15" precision="11" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Right ascension (ICRS) at Ep=2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DE_ICRS" ucd="pos.eq.dec;meta.main" ref="H_2016.000" datatype="double" width="15" precision="11" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Declination (ICRS) at Ep=2016.0</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Sector" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_REGION" -->
+      <DESCRIPTION>TESS observing sector</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Freqlow" ucd="em.freq;src.var" datatype="double" width="19" precision="16" unit="c.d**-1"><!-- ucd="VAR_FREQ" -->
+      <DESCRIPTION>Dominant frequency &lt;4c/d</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Freqlow" ucd="stat.error" datatype="double" width="22" precision="E15" unit="c.d**-1"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Freqlow</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Amplow" ucd="src.var.amplitude" datatype="double" width="19" precision="16" unit="%"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>Amplitude of Freqlow</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Amplow" ucd="stat.error" datatype="double" width="22" precision="E15" unit="%"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Amplow</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Teff" ucd="phys.temperature.effective" datatype="double" width="10" precision="4" unit="K"><!-- ucd="PHYS_TEMP_EFFEC" -->
+      <DESCRIPTION>Effective temperature</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Teff" ucd="stat.error;phys.temperature.effective" datatype="double" width="14" precision="9" unit="K"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Teff</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Rad" ucd="phys.size.radius" datatype="double" width="20" precision="16" unit="solRad"><!-- ucd="PHYS_SIZE_RADIUS_GENERAL" -->
+      <DESCRIPTION>Stellar radius</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Rad" ucd="stat.error" datatype="double" width="19" precision="16" unit="solRad"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Rad</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Lum" ucd="phys.luminosity" datatype="double" width="23" precision="16" unit="solLum"><!-- ucd="PHYS_LUMINOSITY_GENERAL" -->
+      <DESCRIPTION>Stellar luminosity</DESCRIPTION>
+    </FIELD>
+    <FIELD name="e_Lum" ucd="stat.error" datatype="double" width="22" precision="16" unit="solLum"><!-- ucd="ERROR" -->
+      <DESCRIPTION>Error of Lum</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+</RESOURCE>
+
+<RESOURCE ID="yCat_22730007" name="J/ApJS/273/7" type="results">
+  <DESCRIPTION>Multimode delta Scuti stars from ZTF (Jia+, 2024)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/apjs/273/7">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/apjs/273/7">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Jia Qi">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2024ApJS..273....7J">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="ApJS">    Journal name  </INFO>
+  <INFO name="original_date" value="2024">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/273/7">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.22730007">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2025-02-27">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <TABLE ID="J_ApJS_273_7_table4" name="J/ApJS/273/7/table4">
+    <DESCRIPTION>Multi-mode delta Sct stars in ZTF DR20</DESCRIPTION>
+    <!-- RowName: ${ZTF} -->
+    <!-- Definitions of GROUPs and FIELDs -->
+    <FIELD name="_r" ucd="pos.angDistance" datatype="double" width="5" precision="2"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Distance from center (075.21359+30.60748)[FK5/J2000]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/273/7/table4&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="ZTF" ucd="meta.id;meta.main" datatype="char" arraysize="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>ZTF object name (JHHMMSS.ss+DDMMSS.s)</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/273/7/table4&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="Mult" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display the periods of triple- and quadruple-mode delta Sct stars (link to Table 3)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="RAdeg" ucd="pos.eq.ra" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>Right Ascension (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEdeg" ucd="pos.eq.dec" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>[-17.4/80] Declination (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="rmagavg" ucd="phot.mag;stat.mean;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_R" -->
+      <DESCRIPTION>[12.4/20]? Mean magnitude in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="F" ucd="time.period;em.opt.R" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.04/0.22]? F mode period in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="F-psd-r" ucd="stat.fit.param;em.opt.R" datatype="float" width="7" precision="4"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.036/0.93]? Maximum power spectral density (PSD) of F mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="F-fap-r" ucd="stat.probability;em.opt.R" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-320/-5]? False alarm probabilities of F mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="F-amp-r" ucd="src.var.amplitude;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.012/0.54]? Amplitude of F mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="1O-r" ucd="time.period;em.opt.R" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.032/0.221]? 1O mode period in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="1O-psd-r" ucd="stat.fit.param;em.opt.R" datatype="float" width="7" precision="4"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.03/0.95]? Maximum PSD of 1O mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="1O-fap-r" ucd="stat.probability;em.opt.R" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-320/-4.43]? False alarm probabilities of 1O mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="1O-amp-r" ucd="src.var.amplitude;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.01/0.5]? Amplitude of 1O mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2O-r" ucd="time.period;em.opt.R" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.03/0.2]? 2O mode period in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2O-psd-r" ucd="stat.fit.param;em.opt.R" datatype="float" width="7" precision="4"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.1/0.93]? Maximum PSD of 2O mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2O-fap-r" ucd="stat.probability;em.opt.R" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-320/-10.7]? False alarm probabilities of 2O mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2O-amp-r" ucd="src.var.amplitude;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.014/0.42]? Amplitude of 2O mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="3O-r" ucd="time.period;em.opt.R" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.022/0.16]? 3O mode period in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="3O-psd-r" ucd="stat.fit.param;em.opt.R" datatype="float" width="7" precision="4"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.1/0.77]? Maximum PSD of 3O mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="3O-fap-r" ucd="stat.probability;em.opt.R" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-200/-11.4]? False alarm probabilities of 3O mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="3O-amp-r" ucd="src.var.amplitude;em.opt.R" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.013/0.4]? Amplitude of 3O mode in r band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="gmagavg" ucd="phot.mag;stat.mean;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="PHOT_MAG_B" -->
+      <DESCRIPTION>[12.4/20.6]? Mean magnitude in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="F-g" ucd="time.period;em.opt.B" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.041/0.3]? F mode period in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="F-psd-g" ucd="stat.fit.param;em.opt.B" datatype="float" width="7" precision="4"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.05/0.96]? Maximum PSD of F mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="F-fap-g" ucd="stat.probability;em.opt.B" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-320/-6.78]? False alarm probabilities of F mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="F-amp-g" ucd="src.var.amplitude;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.012/0.8]? Amplitude of F mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="1O-g" ucd="time.period;em.opt.B" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.032/0.23]? 1O mode period in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="1O-psd-g" ucd="stat.fit.param;em.opt.B" datatype="float" width="7" precision="4"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.033/0.97]? Maximum PSD of 1O mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="1O-fap-g" ucd="stat.probability;em.opt.B" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-320/-5.5]? False alarm probabilities of 1O mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="1O-amp-g" ucd="src.var.amplitude;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.01/0.7]? Amplitude of 1O mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2O-g" ucd="time.period;em.opt.B" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.03/0.2]? 2O mode period in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2O-psd-g" ucd="stat.fit.param;em.opt.B" datatype="float" width="7" precision="4"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.1/0.94]? Maximum PSD of 2O mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2O-fap-g" ucd="stat.probability;em.opt.B" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-320/-10.1]? False alarm probabilities of 2O mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2O-amp-g" ucd="src.var.amplitude;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.015/0.6]? Amplitude of 2O mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="3O-g" ucd="time.period;em.opt.B" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.022/0.15]? 3O mode period in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="3O-psd-g" ucd="stat.fit.param;em.opt.B" datatype="float" width="7" precision="4"><!-- ucd="FIT_PARAM_VALUE" -->
+      <DESCRIPTION>[0.1/0.77]? Maximum PSD of 3O mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="3O-fap-g" ucd="stat.probability;em.opt.B" datatype="double" width="8" precision="3"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>[-235.3/-10.3]? False alarm probabilities of 3O mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="3O-amp-g" ucd="src.var.amplitude;em.opt.B" datatype="float" width="6" precision="3" unit="mag"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>[0.014/0.52]? Amplitude of 3O mode in g band</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Comp" ucd="meta.ref.url" datatype="short" width="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Comparison of first and second periods with OGLE (link to Table 5)</DESCRIPTION>
+      <VALUES null="-32768" />
+    </FIELD>
+    <FIELD name="C20" ucd="meta.ref.url" datatype="char" arraysize="3"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Display data from Chen+ 2020, J/ApJS/249/18</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/249/18/table2&amp;ID=ZTF${ZTF}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from ZTF names (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from ZTF names (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_273_7_table3" name="J/ApJS/273/7/table3">
+    <DESCRIPTION>Periods of triple- and quadruple-mode delta Scuti stars</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/273/7/table3 -->
+    <FIELD name="_r" ucd="pos.angDistance" datatype="double" width="5" precision="2"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Distance from center (075.21359+30.60748)[FK5/J2000]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/273/7/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="ZTF" ucd="meta.id;meta.main" datatype="char" arraysize="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>ZTF object name (JHHMMSS.ss+DDMMSS.s)</DESCRIPTION>
+<!-- ZTF object name (JHHMMSS.ss+DDMMSS.s) \linkRole{multimode delta Scuti stars in ZTF DR20 (Table 4)} -->
+
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/273/7&amp;-corr=PK=ZTF&amp;ZTF===${ZTF}"/>
+    </FIELD>
+    <FIELD name="RAdeg" ucd="pos.eq.ra" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>Right Ascension, decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEdeg" ucd="pos.eq.dec" datatype="double" width="11" precision="7" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>[-4/79] Declination, decimal degrees (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="F" ucd="time.period" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.045/0.236]? F mode period (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="1O" ucd="time.period" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.034/0.221]? 1O mode period (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="2O" ucd="time.period" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.032/0.184]? 2O mode period (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="3O" ucd="time.period" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.022/0.154]? 3O mode period (1)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Filt" ucd="instr.bandpass" datatype="char" arraysize="1"><!-- ucd="INST_BAND_PASS" -->
+      <DESCRIPTION>ZTF passband ("g" or "r")</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from ZTF names (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from ZTF names (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_ApJS_273_7_table5" name="J/ApJS/273/7/table5">
+    <DESCRIPTION>Comparison of the first periods and second periods of multimode {delta} Sct stars determined by our catalog and the OGLE catalog</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/ApJS/273/7/table5 -->
+    <FIELD name="_r" ucd="pos.angDistance" datatype="double" width="5" precision="2"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Distance from center (075.21359+30.60748)[FK5/J2000]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/273/7/table5&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="ZTF" ucd="meta.id;meta.main" datatype="char" arraysize="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>ZTF object name (JHHMMSS.ss+DDMMSS.s)</DESCRIPTION>
+<!-- ZTF object name (JHHMMSS.ss+DDMMSS.s) \linkRole{multimode delta Scuti stars in ZTF DR20 (Table 4)} -->
+
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/ApJS/273/7&amp;-corr=PK=ZTF&amp;ZTF===${ZTF}"/>
+    </FIELD>
+    <FIELD name="RAdeg" ucd="pos.eq.ra" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_OTHER" -->
+      <DESCRIPTION>[86.7/289] Right Ascension (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="DEdeg" ucd="pos.eq.dec" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_OTHER" -->
+      <DESCRIPTION>[-13.1/21.1] Declination (J2000)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="OGLE-P1" ucd="time.period" datatype="double" width="11" precision="8" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.047/0.19] OGLE first period (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ZTF-P1" ucd="time.period" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.053/0.19] ZTF DR20 first period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="OGLE-P2" ucd="time.period" datatype="double" width="11" precision="8" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.041/0.19] OGLE second period (1)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="ZTF-P2" ucd="time.period" datatype="double" width="10" precision="7" unit="d"><!-- ucd="TIME_PERIOD" -->
+      <DESCRIPTION>[0.041/0.19] ZTF DR20 second period</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Flag" ucd="meta.code.error" datatype="char" arraysize="1"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>Flag (2)</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR?-6N&amp;-info=XML&amp;-out.add=.&amp;&amp;lt;&amp;quot;Note&amp;quot;&amp;catid=22730007&amp;notid=3&amp;-out.emph=${Flag}"/>
+    </FIELD>
+    <FIELD name="Simbad" ucd="meta.ref.url" datatype="char" arraysize="6*"><!-- ucd="DATA_LINK" -->
+      <DESCRIPTION>Simbad column added by the CDS</DESCRIPTION>
+<!-- ask the {\bf\fg{FireBrick}Simbad} data-base about this object -->
+
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from ZTF names (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from ZTF names (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+</RESOURCE>
+
+<RESOURCE ID="yCat_36880093" name="J/A+A/688/A93" type="results">
+  <DESCRIPTION>Sample of ~60000 OBAF-type pulsators (Hey+, 2024)</DESCRIPTION>  <INFO name="ivoid" value="ivo://cds.vizier/j/a+a/688/a93">    IVOID of underlying data collection  </INFO>
+  <INFO name="data_ivoid" value="ivo://cds.vizier/j/a+a/688/a93">    IVOID of underlying data collection  </INFO>
+  <INFO name="creator" value="Hey D.">    First author or institution  </INFO>
+  <INFO name="cites" value="bibcode:2024A&amp;A...688A..93H">    Article or Data origin sources  </INFO>
+  <INFO name="journal" value="A&amp;A">    Journal name  </INFO>
+  <INFO name="original_date" value="2024">    Year of the article publication  </INFO>
+  <INFO name="reference_url" value="https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/688/A93">    Dataset landing page  </INFO>
+  <INFO name="citation" value="doi:10.26093/cds/vizier.36880093">    Dataset identifier that can be used for citation  </INFO>
+  <INFO name="publication_date" value="2024-11-29">    Date of first publication in the data centre  </INFO>
+  <INFO name="rights_uri" value="https://cds.unistra.fr/vizier-org/licences_vizier.html">    Licence URI  </INFO>
+
+  <TABLE ID="J_A_A_688_A93_table1" name="J/A+A/688/A93/table1">
+    <DESCRIPTION>Classifications of the p- and g-mode candidate sample</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/688/A93/table1 -->
+    <FIELD name="_r" ucd="pos.angDistance" datatype="double" width="5" precision="2"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Distance from center (075.21359+30.60748)[FK5/J2000]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/688/A93/table1&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="GaiaDR3" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Gaia DR3 source id</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3&amp;Source=${GaiaDR3}"/>
+    </FIELD>
+    <FIELD name="Sector" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>[1/26] The sector of observation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Pred" ucd="meta.code.class" datatype="char" arraysize="8"><!-- ucd="CLASS_CODE" -->
+      <DESCRIPTION>Predicted class</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PCONTACT" ucd="stat.fit.goodness" datatype="float" width="5" precision="2"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>Probability of CONTACT class</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PDSCT" ucd="stat.fit.goodness" datatype="float" width="5" precision="2"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>Probability of DSCT class</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PEB" ucd="stat.fit.goodness" datatype="float" width="5" precision="2"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>Probability of EB class</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PGDOR/SPB" ucd="stat.fit.goodness" datatype="float" width="5" precision="2"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>Probability of GDOR/SPB class</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PHYBRID" ucd="stat.fit.goodness" datatype="float" width="5" precision="2"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>Probability of HYBRID class</DESCRIPTION>
+    </FIELD>
+    <FIELD name="PROT" ucd="stat.fit.goodness" datatype="float" width="5" precision="2"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>Probability of ROT class</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from Gaia DR3 (ICRS) at Ep=2016.0 (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from Gaia DR3 (ICRS) at Ep=2016.0 (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<!--
+Execution Reports
+ -->
+  <TABLE ID="J_A_A_688_A93_table3" name="J/A+A/688/A93/table3">
+    <DESCRIPTION>Rank ordered tables for the gamma Dor, delta Scuti, and SPB, and beta Cep classified pulsators</DESCRIPTION>
+    <!-- Definitions of GROUPs and FIELDs -->
+
+<!-- +++No column could be found to attach a LINK in table: J/A+A/688/A93/table3 -->
+    <FIELD name="_r" ucd="pos.angDistance" datatype="double" width="5" precision="2"><!-- ucd="POS_ANG_DIST_GENERAL" -->
+      <DESCRIPTION>Distance from center (075.21359+30.60748)[FK5/J2000]</DESCRIPTION>
+    </FIELD>
+    <FIELD name="recno" ucd="meta.record" datatype="int" width="8"><!-- ucd="RECORD" -->
+      <DESCRIPTION>Record number assigned by the VizieR team. Should Not be used for identification.</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-5?-info=XML&amp;-out.add=.&amp;-source=J/A+A/688/A93/table3&amp;recno=${recno}"/>
+    </FIELD>
+    <FIELD name="GaiaDR2" ucd="meta.id" datatype="long" width="19"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>Gaia DR2 source id</DESCRIPTION>
+    </FIELD>
+    <FIELD name="GaiaDR3" ucd="meta.id;meta.main" datatype="long" width="19"><!-- ucd="ID_MAIN" -->
+      <DESCRIPTION>Gaia DR3 source id</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=I/355/gaiadr3&amp;Source=${GaiaDR3}"/>
+    </FIELD>
+    <FIELD name="TIC" ucd="meta.id" datatype="long" width="10"><!-- ucd="ID_ALTERNATIVE" -->
+      <DESCRIPTION>TESS Input Catalog source id</DESCRIPTION>
+      <LINK href="http://vizier.idia.ac.za/viz-bin/VizieR-4?-info=XML&amp;-out.add=.&amp;-source=IV/39/tic82&amp;TIC=${TIC}"/>
+    </FIELD>
+    <FIELD name="Npeaks" ucd="meta.number" datatype="float" width="4" precision="1"><!-- ucd="NUMBER" -->
+      <DESCRIPTION>? Number of peaks present in amplitude spectrum</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Sample" ucd="meta.ref;src.sample" datatype="char" arraysize="4"><!-- ucd="ID_SET" -->
+      <DESCRIPTION>The origin of the sample</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Pred" ucd="meta.code.class" datatype="char" arraysize="8"><!-- ucd="CLASS_CODE" -->
+      <DESCRIPTION>The predicted class</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Predproba" ucd="stat.fit.goodness" datatype="double" width="19" precision="16"><!-- ucd="STAT_PROBABILITY" -->
+      <DESCRIPTION>? The predicted class probability</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="f1TESS" ucd="em.freq;src.var" datatype="double" width="19" precision="16" unit="d**-1"><!-- ucd="VAR_FREQ" -->
+      <DESCRIPTION>? Dominant frequency</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="f2TESS" ucd="em.freq;src.var" datatype="double" width="19" precision="16" unit="d**-1"><!-- ucd="VAR_FREQ" -->
+      <DESCRIPTION>? Secondary frequency</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="A1TESS" ucd="src.var.amplitude" datatype="double" width="21" precision="16"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>? Dominant amplitude (ppt unit)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="A2TESS" ucd="src.var.amplitude" datatype="double" width="21" precision="16"><!-- ucd="VAR_AMPLITUDE_VALUE" -->
+      <DESCRIPTION>? Secondary amplitude (ppt unit)</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="meanFreq" ucd="em.freq;src.var" datatype="double" width="19" precision="16" unit="d**-1"><!-- ucd="VAR_FREQ" -->
+      <DESCRIPTION>? Mean frequency</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="Sector" ucd="obs.field" datatype="short" width="2"><!-- ucd="ID_FIELD" -->
+      <DESCRIPTION>Number of TESS sectors of observation</DESCRIPTION>
+    </FIELD>
+    <FIELD name="Ranking" ucd="meta.code" datatype="double" width="19" precision="16"><!-- ucd="CODE_MISC" -->
+      <DESCRIPTION>? Asteroseismic ranking</DESCRIPTION>
+      <VALUES null="NaN" />
+    </FIELD>
+    <FIELD name="_RA" ucd="pos.eq.ra;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_RA_MAIN" -->
+      <DESCRIPTION>Positions from TIC (right ascension part)</DESCRIPTION>
+    </FIELD>
+    <FIELD name="_DE" ucd="pos.eq.dec;meta.main" ref="J2000" datatype="double" width="9" precision="5" unit="deg"><!-- ucd="POS_EQ_DEC_MAIN" -->
+      <DESCRIPTION>Positions from TIC (declination part)</DESCRIPTION>
+    </FIELD>
+
+<!--  EMPTY result, no DATA part  -->
+
+</TABLE>
+
+<INFO name="Warning" value="can't find table or catalogue: J/A+A/674/A36"/>
+</RESOURCE>
+</VOTABLE>

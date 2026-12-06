@@ -1,0 +1,62 @@
+{
+  "oid": 826205300014128,
+  "errors": [],
+  "matches": [
+    {
+      "oid": 17561015,
+      "main_id": "ATO J278.4318+60.5020",
+      "ra": 278.4318633802367,
+      "dec": 60.50199542938,
+      "otype": "EB*",
+      "nbref": 4,
+      "sep": 0.32090507149703823
+    }
+  ],
+  "aliases": [
+    {
+      "ids": "ATO J278.4318+60.5020|UCAC4 753-055713|2MASS J18334366+6030071|WISE J183343.65+603007.3|ZTF J183343.64+603007.5|Gaia DR3 2157990070016367232"
+    }
+  ],
+  "references": [
+    {
+      "bibcode": "2018AJ....156..241H",
+      "title": "A first catalog of variable stars measured by the Asteroid Terrestrial-impact Last Alert System (ATLAS).",
+      "doi": "10.3847/1538-3881/aae47f"
+    },
+    {
+      "bibcode": "2020ApJS..249...18C",
+      "title": "The Zwicky Transient Facility catalog of periodic variable stars.",
+      "doi": "10.3847/1538-4365/ab9cae"
+    },
+    {
+      "bibcode": "2022ApJ...932..118C",
+      "title": "Searching for Anomalies in the ZTF Catalog of Periodic Variable Stars.",
+      "doi": "10.3847/1538-4357/ac69d4"
+    },
+    {
+      "bibcode": "2022yCat.1358....0G",
+      "title": "Gaia Data Release 3 (Gaia DR3). Part 4. Variability.",
+      "doi": ""
+    }
+  ],
+  "vsx": {
+    "VSXObjects": {
+      "VSXObject": [
+        {
+          "Name": "ZTF J183343.64+603007.5",
+          "RA2000": "278.43186",
+          "Declination2000": "60.50209",
+          "VariabilityType": "EW",
+          "Period": "0.3001534",
+          "Epoch": "2458261.9535",
+          "MaxMag": "14.426 r",
+          "MinMag": "(0.195) r",
+          "Discoverer": "Zwicky Transient Facility (ZTF)",
+          "Category": "Variable",
+          "OID": "1739627",
+          "Constellation": "Dra"
+        }
+      ]
+    }
+  }
+}

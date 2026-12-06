@@ -1,0 +1,117 @@
+[
+  {
+    "oid": 657201400000547,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 17522081,
+        "main_id": "ATO J074.0271+30.3932",
+        "ra": 74.02718337577708,
+        "dec": 30.39331329336305,
+        "otype": "EB*",
+        "nbref": 2,
+        "sep": 0.10001230885642828
+      }
+    ],
+    "vsx_oid": "3067343"
+  },
+  {
+    "oid": 658204300016673,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 17494580,
+        "main_id": "ATO J074.9430+29.7019",
+        "ra": 74.94303912310667,
+        "dec": 29.701900006205,
+        "otype": "EB*",
+        "nbref": 4,
+        "sep": 0.04937822563294148
+      }
+    ],
+    "vsx_oid": "1633389"
+  },
+  {
+    "oid": 658204300027663,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 10083197,
+        "main_id": "CRTS J045919.4+302318",
+        "ra": 74.83084005932,
+        "dec": 30.388468614440008,
+        "otype": "EB*",
+        "nbref": 7,
+        "sep": 0.08499394182843702
+      }
+    ],
+    "vsx_oid": "369621"
+  },
+  {
+    "oid": 657201400009868,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 25472200,
+        "main_id": "ATO J074.1337+29.9350",
+        "ra": 74.13379132323209,
+        "dec": 29.93503876926083,
+        "otype": "EB*",
+        "nbref": 3,
+        "sep": 0.0931733584303139
+      }
+    ],
+    "vsx_oid": "3068886"
+  },
+  {
+    "oid": 658204400013719,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 10083355,
+        "main_id": "CRTS J050120.9+294825",
+        "ra": 75.33750626251,
+        "dec": 29.80708941376,
+        "otype": "EB*",
+        "nbref": 6,
+        "sep": 0.08631628018596893
+      }
+    ],
+    "vsx_oid": "369775"
+  }
+]

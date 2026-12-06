@@ -1,0 +1,63 @@
+PUBLIC DATA AND ATTRIBUTION
+
+ZTF DR24 light-curve excerpts are public IRSA data, available for use without
+restriction under IRSA's data-use policy. Cite the dataset and processing:
+https://doi.org/10.26131/IRSA598
+Masci et al. (2019), https://doi.org/10.1088/1538-3873/aae8ac
+Bellm et al. (2019), https://doi.org/10.1088/1538-3873/aaecbe
+Policy: https://irsa.ipac.caltech.edu/data_use_terms.html
+Some exploratory or control observations were obtained through the public
+SNAD DR24 mirror. Their scientific origin remains ZTF; recorded time fields
+are interpreted as described in the analysis. No DSS material is included.
+
+TESS mission image cutouts from MAST/TESSCut: public-domain mission data under the MAST data-use policy.
+https://doi.org/10.17909/0cp4-2j79
+Ricker et al. (2015), https://doi.org/10.1117/1.JATIS.1.1.014003
+Brasseur et al. (2019), https://ascl.net/1905.007
+Policy: https://archive.stsci.edu/publishing/data-use
+Raw cutouts are retained where aperture, background, or pixel checks require
+them. Their mission headers and provenance are preserved.
+
+Gaia DR3 facts/excerpts, where present, retain ESA's CC BY-NC 3.0 IGO terms:
+https://doi.org/10.5270/esa-qa4lep3
+Gaia Collaboration et al. (2023), https://doi.org/10.1051/0004-6361/202243940
+
+SCoPe comparison facts/excerpts, where present: CC BY 4.0.
+Release https://doi.org/10.5281/zenodo.20057104
+Healy et al. (2024), https://doi.org/10.3847/1538-4365/ad33c6
+The small retained match records do not reproduce the full survey catalogue.
+
+SIMBAD/CDS, AAVSO VSX and TIC records are retained as small factual identity
+or comparison records with their source identifiers. They are not full
+redistributions of those databases. Cite the original catalogue sources
+when reusing their data; TIC: https://doi.org/10.3847/1538-3881/ab3467.
+
+Original code and derived measurements: Zhihao Yao (2026); see LICENSE.txt.
+The scripts implement the analyses described in the accompanying report.
+
+Esmer and Daylan (2025) published tables, CC BY 4.0:
+https://doi.org/10.3847/1538-3881/ae0f9e
+VizieR J/AJ/170/322, downloaded through the CfA mirror on 2026-11-12.
+The complete three-table response is retained for the offline cross-match.
+
+Published comparison-table excerpts (CC BY 4.0 in the source publications):
+Knote et al. (2022): https://doi.org/10.3847/1538-4365/ac770f
+Kleftogiannis et al. (2025): https://doi.org/10.3847/1538-4365/ad93d3
+Zhou et al. (2026): https://doi.org/10.3847/1538-4365/ae4ed5
+Flores Cabrera et al. (2025): https://doi.org/10.1051/0004-6361/202554150
+Guo et al. (2026), factual coordinate list: https://arxiv.org/abs/2602.18127
+The full Marsh catalogue is not redistributed because its licence was not
+verified; only the relevant derived comparison facts are retained.
+
+Pan-STARRS1 DR2 (MAST): https://doi.org/10.17909/s0zg-jx37
+Chambers et al. (2016): https://arxiv.org/abs/1612.05560
+ATLAS-VAR (MAST HLSP): https://doi.org/10.17909/T9H98D
+Heinze et al. (2018): https://doi.org/10.3847/1538-3881/aae47f
+Pan-STARRS1 data may be used, reproduced, and publicly displayed under the
+STScI PS1 data terms. ATLAS-VAR is a MAST HLSP released under CC BY 4.0.
+Policy: https://archive.stsci.edu/publishing/data-use
+PS1: https://registry.opendata.aws/mast-panstarrs/
+MAST is operated by the Space Telescope Science Institute. TESS is funded
+by NASA's Explorer Program. Gaia data are provided by ESA and processed
+by the Gaia Data Processing and Analysis Consortium (DPAC), funded by
+participating national institutions under the Gaia Multilateral Agreement.

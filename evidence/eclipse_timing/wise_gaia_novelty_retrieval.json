@@ -1,0 +1,48 @@
+[
+  {
+    "oid": 610215300000743,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 17521658,
+        "main_id": "ATO J074.3242+28.8459",
+        "ra": 74.3241893256,
+        "dec": 28.845963997251665,
+        "otype": "EB*",
+        "nbref": 6,
+        "sep": 0.13998486613768957
+      }
+    ],
+    "vsx_oid": "633178"
+  },
+  {
+    "oid": 657201400029712,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 25472203,
+        "main_id": "Gaia DR3 156848116842981504",
+        "ra": 74.14729399288709,
+        "dec": 30.150740501456664,
+        "otype": "EB*",
+        "nbref": 1,
+        "sep": 0.09485184779946365
+      }
+    ],
+    "vsx_oid": "3069068"
+  }
+]

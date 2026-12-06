@@ -1,0 +1,8 @@
+{
+  "source": "https://arxiv.org/pdf/1505.00941",
+  "method": "all identifiers extracted from Tables A1--A6 in full 24-page paper; positions decoded from identifiers",
+  "distinct_identifiers": 836,
+  "within_60arcsec": 0,
+  "nearest_identifier": "J123305.52+270803.6",
+  "nearest_arcsec": 32416.270052932523
+}

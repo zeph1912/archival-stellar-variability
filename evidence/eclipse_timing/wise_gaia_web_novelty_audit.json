@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-30",
+  "queries": [
+    "WISE J045717.8+285045",
+    "ZTF J045717.81+285045.5",
+    "Gaia DR3 156518027132194176",
+    "Gaia DR3 156848116842981504",
+    "2MASS J04563534+3009027",
+    "UCAC4 595-015189",
+    "ATO J074.3242+28.8459",
+    "TIC 60664197",
+    "TIC 96789072",
+    "TIC 96789067 eclipsing"
+  ],
+  "result": "No relevant prior source-specific timing publication identified by indexed exact-alias searches. This is not proof of absence.",
+  "primary_reference_urls": [
+    "https://irsa.ipac.caltech.edu/Missions/ztf.html",
+    "https://outerspace.stsci.edu/plugins/viewsource/viewpagesrc.action?pageId=14563420",
+    "https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/J/other/RAA/20.163?format=html&tex=true",
+    "https://tessebs.villanova.edu/60664197",
+    "https://tessebs.villanova.edu/96789072",
+    "https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/J/ApJS/279/50?format=html&tex=true",
+    "https://authors.library.caltech.edu/records/pxafe-wq291"
+  ]
+}

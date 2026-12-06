@@ -1,0 +1,89 @@
+{
+  "created_utc": "2026-10-31T14:50:29.835662+00:00",
+  "targets": [
+    {
+      "oid": 658204200024553,
+      "discovery": [
+        19,
+        44,
+        71
+      ],
+      "validation": [
+        43,
+        59,
+        73,
+        86
+      ]
+    },
+    {
+      "oid": 658204400013719,
+      "discovery": [
+        19,
+        44,
+        71
+      ],
+      "validation": [
+        43
+      ],
+      "added_utc": "2026-10-31T14:52:13.606552+00:00",
+      "reason": "Fresh follow-up of the recorded fourteen-object sample. Longer-period/differential timing or independent g curvature support; no TESS flux inspected."
+    },
+    {
+      "oid": 658204300016673,
+      "discovery": [
+        19,
+        44,
+        71
+      ],
+      "validation": [
+        43
+      ],
+      "added_utc": "2026-10-31T14:52:13.606552+00:00",
+      "reason": "Fresh follow-up of the recorded fourteen-object sample. Longer-period/differential timing or independent g curvature support; no TESS flux inspected."
+    },
+    {
+      "oid": 658204300027663,
+      "discovery": [
+        19,
+        44,
+        71
+      ],
+      "validation": [
+        43,
+        59,
+        73,
+        86
+      ],
+      "added_utc": "2026-10-31T14:52:13.606552+00:00",
+      "reason": "Fresh follow-up of the recorded fourteen-object sample. Longer-period/differential timing or independent g curvature support; no TESS flux inspected."
+    },
+    {
+      "oid": 657201400009868,
+      "discovery": [
+        19
+      ],
+      "validation": [
+        44,
+        71
+      ],
+      "added_utc": "2026-10-31T14:52:13.606552+00:00",
+      "reason": "Fresh follow-up of the recorded fourteen-object sample. Longer-period/differential timing or independent g curvature support; no TESS flux inspected."
+    },
+    {
+      "oid": 657201400000547,
+      "discovery": [
+        19,
+        44,
+        71
+      ],
+      "validation": [
+        59,
+        73,
+        86
+      ],
+      "added_utc": "2026-10-31T14:52:13.606552+00:00",
+      "reason": "Fresh follow-up of the recorded fourteen-object sample. Longer-period/differential timing or independent g curvature support; no TESS flux inspected."
+    }
+  ],
+  "protocol": "Eight local aperture/profile settings inherited from v7; 1800-second exposure matching. Primary, secondary, common and differential clocks assessed. Save discovery fits and predictions before reserved downloads. Selection is exploratory. No permanent physical derivative assumed."
+}

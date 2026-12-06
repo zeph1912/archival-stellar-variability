@@ -1,0 +1,35 @@
+[
+  {
+    "label": "tess_eb_60664197",
+    "url": "https://tessebs.villanova.edu/60664197",
+    "status": 200,
+    "response_file": "raw/catalogs/tess_eb_60664197.txt",
+    "text": " TIC 60664197 details Live version of the TESS EB catalog Home Search Login TIC 60664197 This TESS ID is not in the catalog. "
+  },
+  {
+    "label": "tess_eb_96789072",
+    "url": "https://tessebs.villanova.edu/96789072",
+    "status": 200,
+    "response_file": "raw/catalogs/tess_eb_96789072.txt",
+    "text": " TIC 96789072 details Live version of the TESS EB catalog Home Search Login TIC 96789072 This TESS ID is not in the catalog. "
+  },
+  {
+    "label": "tess_eb_96789067",
+    "url": "https://tessebs.villanova.edu/96789067",
+    "status": 200,
+    "response_file": "raw/catalogs/tess_eb_96789067.txt",
+    "text": " TIC 96789067 details Live version of the TESS EB catalog Home Search Login TIC 96789067 This TESS ID is not in the catalog. "
+  },
+  {
+    "label": "ttt_table3",
+    "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+%2A+FROM+%22J%2FApJS%2F279%2F50%2Ftable3%22+WHERE+TIC+IN+%2860664197%2C96789072%2C96789067%29",
+    "status": 503,
+    "response_file": "raw/catalogs/ttt_table3.txt"
+  },
+  {
+    "label": "ttt_table4",
+    "url": "https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+%2A+FROM+%22J%2FApJS%2F279%2F50%2Ftable4%22+WHERE+TIC+IN+%2860664197%2C96789072%2C96789067%29",
+    "status": 503,
+    "response_file": "raw/catalogs/ttt_table4.txt"
+  }
+]

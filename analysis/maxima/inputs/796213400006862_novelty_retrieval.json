@@ -1,0 +1,82 @@
+{
+  "oid": 796213400006862,
+  "errors": [],
+  "matches": [
+    {
+      "oid": 9119537,
+      "main_id": "LINEAR 20785317",
+      "ra": 263.58939414898,
+      "dec": 57.06056767047,
+      "otype": "EB*",
+      "nbref": 8,
+      "sep": 0.05750848747546172
+    }
+  ],
+  "aliases": [
+    {
+      "ids": "ATO J263.5893+57.0605|ZTF J173421.45+570338.0|Gaia DR3 1422132292399457920|LINEAR 20785317|2MASS J17342143+5703380|SDSS J173421.45+570338.0|CRTS J173421.3+570338|TIC 329172995|Gaia DR2 1422132292399457920"
+    }
+  ],
+  "references": [
+    {
+      "bibcode": "2013AJ....146..101P",
+      "title": "Exploring the variable sky with LINEAR. III. Classification of periodic  light curves.",
+      "doi": "10.1088/0004-6256/146/4/101"
+    },
+    {
+      "bibcode": "2014ApJS..213....9D",
+      "title": "The Catalina surveys periodic variable star catalog.",
+      "doi": "10.1088/0067-0049/213/1/9"
+    },
+    {
+      "bibcode": "2017MNRAS.465.4678M",
+      "title": "Characterization of 9380 contact binaries from the CRTS Variable Sources Catalogue.",
+      "doi": "10.1093/mnras/stw2110"
+    },
+    {
+      "bibcode": "2018AJ....156..241H",
+      "title": "A first catalog of variable stars measured by the Asteroid Terrestrial-impact Last Alert System (ATLAS).",
+      "doi": "10.3847/1538-3881/aae47f"
+    },
+    {
+      "bibcode": "2020ApJS..249...18C",
+      "title": "The Zwicky Transient Facility catalog of periodic variable stars.",
+      "doi": "10.3847/1538-4365/ab9cae"
+    },
+    {
+      "bibcode": "2022ApJ...932..118C",
+      "title": "Searching for Anomalies in the ZTF Catalog of Periodic Variable Stars.",
+      "doi": "10.3847/1538-4357/ac69d4"
+    },
+    {
+      "bibcode": "2022yCat.1358....0G",
+      "title": "Gaia Data Release 3 (Gaia DR3). Part 4. Variability.",
+      "doi": ""
+    },
+    {
+      "bibcode": "2023A&A...674A..16M",
+      "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+      "doi": "10.1051/0004-6361/202245330"
+    }
+  ],
+  "vsx": {
+    "VSXObjects": {
+      "VSXObject": [
+        {
+          "Name": "LINEAR 20785317",
+          "RA2000": "263.58939",
+          "Declination2000": "57.06058",
+          "ProperMotionRA": "1.1000",
+          "ProperMotionDec": "-1.9000",
+          "VariabilityType": "EW",
+          "Period": "0.371877",
+          "MaxMag": "15.91 CV",
+          "MinMag": "(0.47) CV",
+          "Category": "Variable",
+          "OID": "322152",
+          "Constellation": "Dra"
+        }
+      ]
+    }
+  }
+}

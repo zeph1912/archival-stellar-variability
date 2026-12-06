@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-10-30T15:01:11.837055+00:00",
+  "oid": 657201400029712,
+  "discovery_sectors": [
+    19,
+    59,
+    73
+  ],
+  "held_out_sectors": [
+    44,
+    71
+  ],
+  "models": {
+    "linear": {
+      "beta": [
+        -0.004790650465553809,
+        0.0019248863171118784
+      ],
+      "covariance": [
+        [
+          1.666399730913606e-07,
+          -6.4226851099926855e-09
+        ],
+        [
+          -6.4226851099926855e-09,
+          5.688805673903906e-07
+        ]
+      ],
+      "fit_chi": 37.334603576178026
+    },
+    "quadratic": {
+      "beta": [
+        0.0007791245988619255,
+        -0.003959075422898702,
+        -0.01878748482340371
+      ],
+      "covariance": [
+        [
+          9.975686905983986e-07,
+          -8.842234447355232e-07,
+          -2.8028170777003134e-06
+        ],
+        [
+          -8.842234447355231e-07,
+          1.4961973845427978e-06,
+          2.960921807201717e-06
+        ],
+        [
+          -2.802817077700313e-06,
+          2.9609218072017174e-06,
+          9.454220808034576e-06
+        ]
+      ],
+      "fit_chi": 2.6385420827825414e-29
+    }
+  },
+  "phase_reference_frequency": 0.2788882015003805,
+  "phase_template_measurement": "Original fixed ZTF-derived flux template; annual/sector low-harmonic shape terms; aperture 1.5 px primary, radii 1 and 2 sensitivity checks. TESS period offset and phase offset unconstrained in timing comparison.",
+  "status": "frozen before downloading new sector 44/71 images",
+  "claim_scope": "nonlinear photometric eclipse timings; not a secular rate or third-body identification"
+}

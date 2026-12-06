@@ -1,0 +1,77 @@
+{
+  "oid": 760204100000371,
+  "errors": [],
+  "matches": [
+    {
+      "oid": 9118627,
+      "main_id": "LINEAR 14337546",
+      "ra": 230.64469718363,
+      "dec": 45.65702824313,
+      "otype": "EB*",
+      "nbref": 7,
+      "sep": 0.3492665767088838
+    }
+  ],
+  "aliases": [
+    {
+      "ids": "TIC 116378661|ATO J230.6446+45.6570|ZTF J152234.71+453925.6|Gaia DR3 1395631072872571392|LINEAR 14337546|2MASS J15223472+4539254|SDSS J152234.72+453925.3|CRTS J152234.7+453925|Gaia DR2 1395631072872571392"
+    }
+  ],
+  "references": [
+    {
+      "bibcode": "2013AJ....146..101P",
+      "title": "Exploring the variable sky with LINEAR. III. Classification of periodic  light curves.",
+      "doi": "10.1088/0004-6256/146/4/101"
+    },
+    {
+      "bibcode": "2014ApJS..213....9D",
+      "title": "The Catalina surveys periodic variable star catalog.",
+      "doi": "10.1088/0067-0049/213/1/9"
+    },
+    {
+      "bibcode": "2018AJ....156..241H",
+      "title": "A first catalog of variable stars measured by the Asteroid Terrestrial-impact Last Alert System (ATLAS).",
+      "doi": "10.3847/1538-3881/aae47f"
+    },
+    {
+      "bibcode": "2020ApJS..249...18C",
+      "title": "The Zwicky Transient Facility catalog of periodic variable stars.",
+      "doi": "10.3847/1538-4365/ab9cae"
+    },
+    {
+      "bibcode": "2022ApJ...932..118C",
+      "title": "Searching for Anomalies in the ZTF Catalog of Periodic Variable Stars.",
+      "doi": "10.3847/1538-4357/ac69d4"
+    },
+    {
+      "bibcode": "2022yCat.1358....0G",
+      "title": "Gaia Data Release 3 (Gaia DR3). Part 4. Variability.",
+      "doi": ""
+    },
+    {
+      "bibcode": "2023A&A...674A..16M",
+      "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+      "doi": "10.1051/0004-6361/202245330"
+    }
+  ],
+  "vsx": {
+    "VSXObjects": {
+      "VSXObject": [
+        {
+          "Name": "LINEAR 14337546",
+          "RA2000": "230.64468",
+          "Declination2000": "45.65704",
+          "ProperMotionRA": "-2.8000",
+          "ProperMotionDec": "9.6000",
+          "VariabilityType": "EW",
+          "Period": "0.457370",
+          "MaxMag": "14.46 CV",
+          "MinMag": "(0.35) CV",
+          "Category": "Variable",
+          "OID": "320919",
+          "Constellation": "Boo"
+        }
+      ]
+    }
+  }
+}

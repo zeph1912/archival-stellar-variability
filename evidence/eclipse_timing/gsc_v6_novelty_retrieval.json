@@ -1,0 +1,149 @@
+[
+  {
+    "oid": 667202300007576,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 9119075,
+        "main_id": "LINEAR 17613281",
+        "ra": 149.77683914206,
+        "dec": 29.68053338818,
+        "otype": "EB*",
+        "nbref": 9,
+        "sep": 0.1402070372553559
+      }
+    ],
+    "vsx_oid": "321535"
+  },
+  {
+    "oid": 727213200004504,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 17614579,
+        "main_id": "ATO J290.1190+44.0820",
+        "ra": 290.1191075800971,
+        "dec": 44.08207741676112,
+        "otype": "EB*",
+        "nbref": 5,
+        "sep": 0.3116932829207953
+      }
+    ],
+    "vsx_oid": "1875271"
+  },
+  {
+    "oid": 610215300000339,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 17467638,
+        "main_id": "ATO J074.4514+28.8766",
+        "ra": 74.45141015028042,
+        "dec": 28.87664071671611,
+        "otype": "EB*",
+        "nbref": 5,
+        "sep": 0.056634130608633274
+      },
+      {
+        "oid": 30731310,
+        "main_id": "Gaia DR3 156506654058847872",
+        "ra": 74.44515920027126,
+        "dec": 28.878109334266107,
+        "otype": "*",
+        "nbref": 1,
+        "sep": 20.41163067054376
+      }
+    ],
+    "vsx_oid": "1632454"
+  },
+  {
+    "oid": 658204200024553,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 17522160,
+        "main_id": "ATO J074.6396+30.6383",
+        "ra": 74.63965394182708,
+        "dec": 30.63837568918528,
+        "otype": "EB*",
+        "nbref": 5,
+        "sep": 0.09273916185603541
+      }
+    ],
+    "vsx_oid": "1632810"
+  },
+  {
+    "oid": 658204200002564,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 17550196,
+        "main_id": "ATO J074.6813+31.1311",
+        "ra": 74.68137555931916,
+        "dec": 31.13114900980333,
+        "otype": "EB*",
+        "nbref": 6,
+        "sep": 0.13308772634145302
+      }
+    ],
+    "vsx_oid": "611952"
+  },
+  {
+    "oid": 657201400031761,
+    "retrieved": [
+      "simbad",
+      "ids",
+      "refs",
+      "gaia",
+      "vsx"
+    ],
+    "errors": [],
+    "simbad_candidates": [
+      {
+        "oid": 24431211,
+        "main_id": "ZTF J045806.88+302403.0",
+        "ra": 74.52868676478876,
+        "dec": 30.400844363095,
+        "otype": "EB*",
+        "nbref": 2,
+        "sep": 0.05128835191001113
+      }
+    ],
+    "vsx_oid": "1632606"
+  }
+]

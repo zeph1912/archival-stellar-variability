@@ -1,0 +1,90 @@
+{
+  "746212200002436": {
+    "matched": false,
+    "closest_distance_arcsec": 12413.914347854092
+  },
+  "746213300004382": {
+    "matched": false,
+    "closest_distance_arcsec": 20670.889871576266
+  },
+  "749210300002377": {
+    "matched": true,
+    "closest_distance_arcsec": 0.9842349284085907,
+    "id": "CSS_J083644.3+482342",
+    "dmax": 0.018,
+    "dmax_err": 0.018,
+    "slope": 0.00131,
+    "slope_err": 0.00163,
+    "interpretation": "Published folded maxima difference and mean-brightness trend, not an epoch-dependent maxima-difference measurement."
+  },
+  "760204100000371": {
+    "matched": false,
+    "closest_distance_arcsec": 2274.498462764281
+  },
+  "796213400006862": {
+    "matched": true,
+    "closest_distance_arcsec": 0.7589276785657278,
+    "id": "CSS_J173421.3+570338",
+    "dmax": -0.034,
+    "dmax_err": 0.03,
+    "slope": -0.00873,
+    "slope_err": 0.00205,
+    "interpretation": "Published folded maxima difference and mean-brightness trend, not an epoch-dependent maxima-difference measurement."
+  },
+  "648216300005098": {
+    "matched": true,
+    "closest_distance_arcsec": 1.3166586025759133,
+    "id": "CSS_J234701.1+354222",
+    "dmax": 0.052,
+    "dmax_err": 0.019,
+    "slope": -0.00424,
+    "slope_err": 0.00153,
+    "interpretation": "Published folded maxima difference and mean-brightness trend, not an epoch-dependent maxima-difference measurement."
+  },
+  "823214400001602": {
+    "matched": false,
+    "closest_distance_arcsec": 9592.948086835195
+  },
+  "634214200004512": {
+    "matched": true,
+    "closest_distance_arcsec": 0.23883560965380918,
+    "id": "CSS_J170612.8+293018",
+    "dmax": -0.019,
+    "dmax_err": 0.016,
+    "slope": -4e-05,
+    "slope_err": 0.0011,
+    "interpretation": "Published folded maxima difference and mean-brightness trend, not an epoch-dependent maxima-difference measurement."
+  },
+  "724208200007104": {
+    "matched": false,
+    "closest_distance_arcsec": 1796.4444833520965
+  },
+  "796208400001973": {
+    "matched": false,
+    "closest_distance_arcsec": 3047.234608744246
+  },
+  "826205300014128": {
+    "matched": false,
+    "closest_distance_arcsec": 19577.391245294628
+  },
+  "635206100011348": {
+    "matched": false,
+    "closest_distance_arcsec": 1777.5225228144413
+  },
+  "798216300005133": {
+    "matched": false,
+    "closest_distance_arcsec": 11853.783150054373
+  },
+  "764216200014561": {
+    "matched": false,
+    "closest_distance_arcsec": 2222.4008289778853
+  },
+  "683201300021472": {
+    "matched": false,
+    "closest_distance_arcsec": 36415.924646018
+  },
+  "828211400007016": {
+    "matched": false,
+    "closest_distance_arcsec": 47429.70558380718
+  }
+}

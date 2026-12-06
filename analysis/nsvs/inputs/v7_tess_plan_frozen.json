@@ -1,0 +1,52 @@
+{
+  "created_utc": "2026-10-31T14:07:40.245172+00:00",
+  "targets": [
+    {
+      "oid": 610215300000339,
+      "discovery": [
+        19,
+        44,
+        71
+      ],
+      "validation": [
+        43
+      ]
+    },
+    {
+      "oid": 667202300007576,
+      "discovery": [
+        21
+      ],
+      "validation": [
+        48
+      ]
+    },
+    {
+      "oid": 657201400015105,
+      "discovery": [
+        19,
+        44,
+        71
+      ],
+      "validation": [
+        43
+      ],
+      "added_utc": "2026-10-31T14:14:01.743096+00:00",
+      "reason": "Brightest remaining candidate, r timing curvature survives annual shape evolution; no TESS flux yet inspected."
+    },
+    {
+      "oid": 657201400033283,
+      "discovery": [
+        19,
+        44,
+        71
+      ],
+      "validation": [
+        43
+      ],
+      "added_utc": "2026-10-31T14:14:59.940138+00:00",
+      "reason": "Cubic phase law improves independently modelled r and g, whereas flexible quadratic model is weak. TESS data not yet inspected. This is an adaptive screen extension."
+    }
+  ],
+  "protocol": "Measure both eclipses independently; 8 prespecified aperture/shape configurations; match to 1800-second exposures. Record predictions before any validation-sector retrieval. LINEAR 17613281 has only two sectors; test r-frozen phase changes with arbitrary survey zero-point calibrated using sector21. No TESS-only quadratic claim from two points."
+}

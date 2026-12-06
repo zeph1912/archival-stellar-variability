@@ -1,0 +1,83 @@
+{
+  "oid": 796208400001973,
+  "errors": [],
+  "matches": [
+    {
+      "oid": 10101164,
+      "main_id": "CRTS J165333.9+534350",
+      "ra": 253.39154353725,
+      "dec": 53.730634725920005,
+      "otype": "EB*",
+      "nbref": 8,
+      "sep": 0.09392444667106024
+    }
+  ],
+  "aliases": [
+    {
+      "ids": "ATO J253.3915+53.7306|ZTF J165333.96+534350.3|LAMOST J165333.97+534350.2|Gaia DR3 1426004703632782336|CRTS J165333.9+534350|Gaia DR2 1426004703632782336"
+    }
+  ],
+  "references": [
+    {
+      "bibcode": "2014ApJS..213....9D",
+      "title": "The Catalina surveys periodic variable star catalog.",
+      "doi": "10.1088/0067-0049/213/1/9"
+    },
+    {
+      "bibcode": "2018AJ....156..241H",
+      "title": "A first catalog of variable stars measured by the Asteroid Terrestrial-impact Last Alert System (ATLAS).",
+      "doi": "10.3847/1538-3881/aae47f"
+    },
+    {
+      "bibcode": "2020ApJS..249...18C",
+      "title": "The Zwicky Transient Facility catalog of periodic variable stars.",
+      "doi": "10.3847/1538-4365/ab9cae"
+    },
+    {
+      "bibcode": "2020RAA....20..163Q",
+      "title": "Contact binaries at different evolutionary stages.",
+      "doi": "10.1088/1674-4527/20/10/163"
+    },
+    {
+      "bibcode": "2022ApJ...932..118C",
+      "title": "Searching for Anomalies in the ZTF Catalog of Periodic Variable Stars.",
+      "doi": "10.3847/1538-4357/ac69d4"
+    },
+    {
+      "bibcode": "2022yCat.1358....0G",
+      "title": "Gaia Data Release 3 (Gaia DR3). Part 4. Variability.",
+      "doi": ""
+    },
+    {
+      "bibcode": "2023A&A...674A..16M",
+      "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+      "doi": "10.1051/0004-6361/202245330"
+    },
+    {
+      "bibcode": "2023A&A...674A..34G",
+      "title": "{\\em Gaia} Data Release 3 Stellar multiplicity, a teaser for the hidden treasure.",
+      "doi": "10.1051/0004-6361/202243782"
+    }
+  ],
+  "vsx": {
+    "VSXObjects": {
+      "VSXObject": [
+        {
+          "Name": "CSS_J165333.9+534350",
+          "RA2000": "253.39154",
+          "Declination2000": "53.73063",
+          "ProperMotionRA": "1.7000",
+          "ProperMotionDec": "-2.8000",
+          "VariabilityType": "EW",
+          "Period": "0.697781",
+          "MaxMag": "14.07 CV",
+          "MinMag": "(0.39) CV",
+          "SpectralType": "F0",
+          "Category": "Variable",
+          "OID": "388071",
+          "Constellation": "Dra"
+        }
+      ]
+    }
+  }
+}

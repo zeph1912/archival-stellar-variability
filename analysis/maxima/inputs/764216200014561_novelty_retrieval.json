@@ -1,0 +1,67 @@
+{
+  "oid": 764216200014561,
+  "errors": [],
+  "matches": [
+    {
+      "oid": 17562971,
+      "main_id": "ATO J267.6838+50.5270",
+      "ra": 267.68387310561457,
+      "dec": 50.52702855587833,
+      "otype": "EB*",
+      "nbref": 5,
+      "sep": 0.13730635939801136
+    }
+  ],
+  "aliases": [
+    {
+      "ids": "ATO J267.6838+50.5270|UCAC4 703-058476|2MASS J17504412+5031373|WISE J175044.12+503137.3|ZTF J175044.12+503137.2|Gaia DR3 1367465158382127616"
+    }
+  ],
+  "references": [
+    {
+      "bibcode": "2018AJ....156..241H",
+      "title": "A first catalog of variable stars measured by the Asteroid Terrestrial-impact Last Alert System (ATLAS).",
+      "doi": "10.3847/1538-3881/aae47f"
+    },
+    {
+      "bibcode": "2020ApJS..249...18C",
+      "title": "The Zwicky Transient Facility catalog of periodic variable stars.",
+      "doi": "10.3847/1538-4365/ab9cae"
+    },
+    {
+      "bibcode": "2022ApJ...932..118C",
+      "title": "Searching for Anomalies in the ZTF Catalog of Periodic Variable Stars.",
+      "doi": "10.3847/1538-4357/ac69d4"
+    },
+    {
+      "bibcode": "2022yCat.1358....0G",
+      "title": "Gaia Data Release 3 (Gaia DR3). Part 4. Variability.",
+      "doi": ""
+    },
+    {
+      "bibcode": "2023A&A...674A..16M",
+      "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+      "doi": "10.1051/0004-6361/202245330"
+    }
+  ],
+  "vsx": {
+    "VSXObjects": {
+      "VSXObject": [
+        {
+          "Name": "ZTF J175044.12+503137.2",
+          "RA2000": "267.68387",
+          "Declination2000": "50.52700",
+          "VariabilityType": "EW",
+          "Period": "0.5969896",
+          "Epoch": "2458290.7189",
+          "MaxMag": "15.961 g",
+          "MinMag": "(0.327) g",
+          "Discoverer": "Zwicky Transient Facility (ZTF)",
+          "Category": "Variable",
+          "OID": "1724526",
+          "Constellation": "Dra"
+        }
+      ]
+    }
+  }
+}

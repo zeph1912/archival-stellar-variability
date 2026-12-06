@@ -1,0 +1,71 @@
+{
+  "oid": 683201300021472,
+  "errors": [],
+  "matches": [
+    {
+      "oid": 15275054,
+      "main_id": "ATO J277.2019+29.6982",
+      "ra": 277.20196972309,
+      "dec": 29.69829675145,
+      "otype": "EB*",
+      "nbref": 6,
+      "sep": 0.07703368856019675
+    }
+  ],
+  "aliases": [
+    {
+      "ids": "TIC 424517985|ATO J277.2019+29.6982|ZTF J182848.47+294153.8|Gaia DR3 4588163380201984512|Gaia DR2 4588163380201984512|UCAC4 599-063510|2MASS J18284846+2941539|MDV 828"
+    }
+  ],
+  "references": [
+    {
+      "bibcode": "2018AJ....156..241H",
+      "title": "A first catalog of variable stars measured by the Asteroid Terrestrial-impact Last Alert System (ATLAS).",
+      "doi": "10.3847/1538-3881/aae47f"
+    },
+    {
+      "bibcode": "2018RAA....18...92A",
+      "title": "New variable stars from the photographic archive: semi-automated discoveries, attempts at automatic classification and the new field 104 Her.",
+      "doi": "10.1088/1674-4527/18/8/92"
+    },
+    {
+      "bibcode": "2020ApJS..249...18C",
+      "title": "The Zwicky Transient Facility catalog of periodic variable stars.",
+      "doi": "10.3847/1538-4365/ab9cae"
+    },
+    {
+      "bibcode": "2022ApJ...932..118C",
+      "title": "Searching for Anomalies in the ZTF Catalog of Periodic Variable Stars.",
+      "doi": "10.3847/1538-4357/ac69d4"
+    },
+    {
+      "bibcode": "2022yCat.1358....0G",
+      "title": "Gaia Data Release 3 (Gaia DR3). Part 4. Variability.",
+      "doi": ""
+    },
+    {
+      "bibcode": "2023A&A...674A..16M",
+      "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+      "doi": "10.1051/0004-6361/202245330"
+    }
+  ],
+  "vsx": {
+    "VSXObjects": {
+      "VSXObject": [
+        {
+          "Name": "WISE J182848.4+294153",
+          "RA2000": "277.20197",
+          "Declination2000": "29.69830",
+          "VariabilityType": "EW",
+          "Period": "0.7187014",
+          "Epoch": "2458290.7401",
+          "MaxMag": "14.500 r",
+          "MinMag": "(0.445) r",
+          "Category": "Variable",
+          "OID": "641787",
+          "Constellation": "Lyr"
+        }
+      ]
+    }
+  }
+}

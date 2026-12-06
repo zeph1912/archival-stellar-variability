@@ -1,0 +1,162 @@
+[
+  {
+    "oid": "766204400015360",
+    "catalogue_table": "J/A+A/710/A245/table1",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=289.482269+44.2999&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "766204400015360",
+    "catalogue_table": "J/A+A/686/A174/tablea1",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=289.482269+44.2999&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "766204400015360",
+    "catalogue_table": "J/A+A/703/A240/table1",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=289.482269+44.2999&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "766204400015360",
+    "catalogue_table": "J/A+A/703/A240/table2",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=289.482269+44.2999&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "766204400015360",
+    "catalogue_table": "J/A+A/703/A240/table3",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=289.482269+44.2999&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "766204400015360",
+    "catalogue_table": "J/ApJS/273/7/table4",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=289.482269+44.2999&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "766204400015360",
+    "catalogue_table": "J/ApJS/273/7/table3",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=289.482269+44.2999&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "766204400015360",
+    "catalogue_table": "J/ApJS/273/7/table5",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=289.482269+44.2999&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "766204400015360",
+    "catalogue_table": "J/A+A/688/A93/table1",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=289.482269+44.2999&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "766204400015360",
+    "catalogue_table": "J/A+A/688/A93/table3",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=289.482269+44.2999&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "658204100013603",
+    "catalogue_table": "J/A+A/710/A245/table1",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=75.213593+30.607485&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "658204100013603",
+    "catalogue_table": "J/A+A/686/A174/tablea1",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=75.213593+30.607485&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "658204100013603",
+    "catalogue_table": "J/A+A/703/A240/table1",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=75.213593+30.607485&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "658204100013603",
+    "catalogue_table": "J/A+A/703/A240/table2",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=75.213593+30.607485&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "658204100013603",
+    "catalogue_table": "J/A+A/703/A240/table3",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=75.213593+30.607485&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "658204100013603",
+    "catalogue_table": "J/ApJS/273/7/table4",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=75.213593+30.607485&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "658204100013603",
+    "catalogue_table": "J/ApJS/273/7/table3",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=75.213593+30.607485&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "658204100013603",
+    "catalogue_table": "J/ApJS/273/7/table5",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=75.213593+30.607485&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "658204100013603",
+    "catalogue_table": "J/A+A/688/A93/table1",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=75.213593+30.607485&-c.rs=10&-out.all=1&-out.max=100"
+  },
+  {
+    "oid": "658204100013603",
+    "catalogue_table": "J/A+A/688/A93/table3",
+    "radius_arcsec": 10,
+    "status": "completed",
+    "rows": 0,
+    "query_url": "https://vizier.idia.ac.za/viz-bin/votable?-source=J%2FA%2BA%2F710%2FA245%2CJ%2FA%2BA%2F674%2FA36%2CJ%2FA%2BA%2F686%2FA174%2CJ%2FA%2BA%2F703%2FA240%2CJ%2FApJS%2F273%2F7%2CJ%2FA%2BA%2F688%2FA93&-c=75.213593+30.607485&-c.rs=10&-out.all=1&-out.max=100"
+  }
+]

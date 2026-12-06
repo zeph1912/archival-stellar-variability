@@ -1,0 +1,72 @@
+{
+  "oid": 634214200004512,
+  "errors": [],
+  "matches": [
+    {
+      "oid": 10101935,
+      "main_id": "CRTS J170612.8+293018",
+      "ra": 256.55350567872,
+      "dec": 29.50507570871,
+      "otype": "EB*",
+      "nbref": 6,
+      "sep": 0.19556989285675197
+    }
+  ],
+  "aliases": [
+    {
+      "ids": "ATO J256.5534+29.5050|ZTF J170612.83+293018.4|Gaia DR3 1309146168291951232|CRTS J170612.8+293018|Gaia DR2 1309146168291951232"
+    }
+  ],
+  "references": [
+    {
+      "bibcode": "2014ApJS..213....9D",
+      "title": "The Catalina surveys periodic variable star catalog.",
+      "doi": "10.1088/0067-0049/213/1/9"
+    },
+    {
+      "bibcode": "2017MNRAS.465.4678M",
+      "title": "Characterization of 9380 contact binaries from the CRTS Variable Sources Catalogue.",
+      "doi": "10.1093/mnras/stw2110"
+    },
+    {
+      "bibcode": "2018AJ....156..241H",
+      "title": "A first catalog of variable stars measured by the Asteroid Terrestrial-impact Last Alert System (ATLAS).",
+      "doi": "10.3847/1538-3881/aae47f"
+    },
+    {
+      "bibcode": "2020ApJS..249...18C",
+      "title": "The Zwicky Transient Facility catalog of periodic variable stars.",
+      "doi": "10.3847/1538-4365/ab9cae"
+    },
+    {
+      "bibcode": "2022ApJ...932..118C",
+      "title": "Searching for Anomalies in the ZTF Catalog of Periodic Variable Stars.",
+      "doi": "10.3847/1538-4357/ac69d4"
+    },
+    {
+      "bibcode": "2023A&A...674A..16M",
+      "title": "{\\em Gaia} Data Release 3 The first {\\em Gaia} catalogue of eclipsing-binary candidates.",
+      "doi": "10.1051/0004-6361/202245330"
+    }
+  ],
+  "vsx": {
+    "VSXObjects": {
+      "VSXObject": [
+        {
+          "Name": "CSS_J170612.8+293018",
+          "RA2000": "256.55342",
+          "Declination2000": "29.50517",
+          "ProperMotionRA": "0.0000",
+          "ProperMotionDec": "3.7000",
+          "VariabilityType": "EW",
+          "Period": "0.302736",
+          "MaxMag": "15.00 CV",
+          "MinMag": "(0.34) CV",
+          "Category": "Variable",
+          "OID": "388861",
+          "Constellation": "Her"
+        }
+      ]
+    }
+  }
+}

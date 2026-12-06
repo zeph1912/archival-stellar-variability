@@ -1,0 +1,513 @@
+{
+  "retrieved_utc": "2026-11-12",
+  "source": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/170/322&-out.all&-out.max=unlimited",
+  "match_radius_arcsec": 10,
+  "positive_control_tic": 142979644,
+  "positive_control_pass": true,
+  "comparisons": [
+    {
+      "oid": "766204400015360",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "658204100013603",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "766204400044402",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "624216100003308",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "610215300000743",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "658204200002564",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "657201400015105",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "657201400029712",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "658204400013719",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "746213300004382",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "760204100000371",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "796213400006862",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "648216300005098",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "823214400001602",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "634214200004512",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "724208200007104",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "796208400001973",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "635206100011348",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "798216300005133",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "764216200014561",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "683201300021472",
+      "table": "J_AJ_170_322_tablea2",
+      "rows": 152,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": true
+    },
+    {
+      "oid": "766204400015360",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "658204100013603",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "766204400044402",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "624216100003308",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "610215300000743",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "658204200002564",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "657201400015105",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "657201400029712",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "658204400013719",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "746213300004382",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "760204100000371",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "796213400006862",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "648216300005098",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "823214400001602",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "634214200004512",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "724208200007104",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "796208400001973",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "635206100011348",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "798216300005133",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "764216200014561",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "683201300021472",
+      "table": "J_AJ_170_322_tablec1",
+      "rows": 3610,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "766204400015360",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "658204100013603",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "766204400044402",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "624216100003308",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "610215300000743",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "658204200002564",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "657201400015105",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "657201400029712",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "658204400013719",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "746213300004382",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "760204100000371",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "796213400006862",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "648216300005098",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "823214400001602",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "634214200004512",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "724208200007104",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "796208400001973",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "635206100011348",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "798216300005133",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "764216200014561",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    },
+    {
+      "oid": "683201300021472",
+      "table": "J_AJ_170_322_tablec2",
+      "rows": 16659,
+      "tic_matches": 0,
+      "position_matches": 0,
+      "position_check_available": false
+    }
+  ]
+}

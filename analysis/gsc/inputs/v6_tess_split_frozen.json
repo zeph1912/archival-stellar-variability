@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-10-31T01:59:59.559334+00:00",
+  "targets": [
+    {
+      "oid": 727213200004504,
+      "discovery": [
+        14,
+        41,
+        55
+      ],
+      "validation": [
+        74,
+        82
+      ]
+    },
+    {
+      "oid": 658204200002564,
+      "discovery": [
+        19,
+        44,
+        71
+      ],
+      "validation": [
+        59,
+        73
+      ],
+      "frozen_utc": "2026-10-31T02:04:08.305950+00:00",
+      "selection": "brightest remaining target with strong ZTF timing residuals; reserve two sectors before downloading any TESS data for this object"
+    }
+  ],
+  "protocol": "Fit local primary and secondary centres independently, match 1800-second exposures, use previous v5 shape and clustered-error protocol; estimate linear/quadratic TESS clocks using discovery sectors only, reserve validation sectors until predictions are saved. Investigative failures and changes must be disclosed.",
+  "discovery_only_amendment": {
+    "utc": "2026-10-31T02:03:12.348567+00:00",
+    "reason": "Deconvolved harmonic reference minima ring near the exposure sinc zero for the 0.216-day binary. Use exposure-averaged harmonic reference minima; local fit unchanged. Held-out sectors 74 and 82 not retrieved or inspected."
+  }
+}
